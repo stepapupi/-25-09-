@@ -718,7 +718,7 @@ function App() {
   const [hint, setHint] = React.useState("waiting");
   React.useEffect(() => {
     if (hint !== "waiting") return;
-    const timer = window.setTimeout(() => setHint("visible"), 4000);
+    const timer = window.setTimeout(() => setHint("visible"), 4500);
     return () => window.clearTimeout(timer);
   }, [hint]);
 
