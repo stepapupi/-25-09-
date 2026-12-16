@@ -1,0 +1,6 @@
+{
+  "name": "lab10-job-search",
+  "private": true,
+  "scripts": { "test": "jest --runInBand" },
+  "devDependencies": { "jest": "^30.0.0" }
+}
