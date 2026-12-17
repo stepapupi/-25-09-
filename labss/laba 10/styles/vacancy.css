@@ -1,0 +1,36 @@
+.vacancy p { white-space:pre-line }
+.vacancy .respond { margin-top:12px }
+
+.details,.back { text-decoration:none }
+.back { display:inline-block; margin-bottom:22px; color:#5020cd; font-weight:bold }
+.back:hover { text-decoration:underline }
+.columns { display:grid; grid-template-columns:minmax(0,1.65fr) minmax(0,1fr); align-items:start; gap:22px }
+.columns h1,.resume h1 { font-size:clamp(26px,4vw,40px); margin-bottom:12px }
+.columns h2 { margin:5px 0 }
+.columns p { line-height:1.6; white-space:pre-line }
+.vacancy article:first-child { border-top:5px solid #5324db }
+.vacancy .respond { background:#5324db; color:white; margin-bottom:12px }
+.vacancy .respond:disabled { background:#dcf7ed; color:#166447 }
+.rating { color:#865000; font-weight:bold }
+.company .rating { margin-left:auto }
+.stars { display:flex; margin:4px 0 }
+.stars button { background:none; color:#a0a5b7; font-size:28px; padding:2px; width:20%; max-width:44px }
+.stars .gold,.stars button:hover { color:#e29404 }
+
+.vacancy ul { margin:10px 0; padding-left:22px; line-height:1.55 }
+.vacancy li { margin-bottom:8px; white-space:pre-line }
+.vacancy li::marker { color:#5324db }
+.taskExample { background:#f3efff; border-radius:14px; padding:16px }
+.taskExample b { color:#5020cd }
+.taskExample p { margin-bottom:0; color:inherit }
+
+.related { margin-top:36px }
+.related a {
+  display:flex; flex-direction:column; gap:9px; position:relative;
+  padding:22px; background:white; color:inherit; border:1px solid #e6e7ef;
+  border-radius:20px; text-decoration:none
+}
+.related a:hover,.related a:focus-visible { background:#f2efff; border-color:#7951ee }
+.related a::after { content:"↗"; position:absolute; right:20px; top:16px; font-size:24px; color:#5324db }
+.related b { font-size:19px; padding-right:28px }
+.related strong { color:#5324db; margin-top:auto }

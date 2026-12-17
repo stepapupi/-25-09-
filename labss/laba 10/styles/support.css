@@ -1,0 +1,16 @@
+.helpIntro { position:relative; overflow:hidden; padding:clamp(22px,4vw,46px); background:#eae5ff; border-radius:28px; margin-bottom:22px }
+.helpIntro h1 { font-size:clamp(28px,4vw,48px) }
+.helpIntro input { width:min(600px,70%); padding:16px }
+.helpIntro svg { position:absolute; width:24%; height:86%; top:7%; right:3%; transform:rotate(12deg); color:#602ae0; fill:#faf8ff; stroke-width:1; filter:drop-shadow(0 10px 10px #5324db33) }
+.support .columns h2 { margin:0 0 16px }
+.support details { padding:18px 0; border-top:1px solid #e8e4f6 }
+.support summary { color:#231e38 }
+.support summary:hover,.support details[open] summary { color:#5324db }
+.support details p,.support [role=status]:not(:empty) { margin:14px 0 0 }
+.ticket { margin:14px 0 }
+.ticket p { white-space:pre-wrap }
+@media(max-width:740px) {
+  .helpLink { font-size:14px; padding:8px }
+  .helpIntro svg { display:none }
+  .helpIntro input { width:100% }
+}

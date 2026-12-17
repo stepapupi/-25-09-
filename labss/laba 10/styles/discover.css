@@ -1,0 +1,27 @@
+.more { display:block; margin:22px auto 40px }
+.removeGroup,.feedback { margin-top:18px }
+.bolt { color:#ff9500; font-size:1.15em }
+.popular,.leaders { display:grid; gap:14px }
+.popular { grid-template-columns:repeat(4,minmax(0,1fr)) }
+.popular button,.leaders button {
+  background:white; color:#19162b; border:1px solid #dedde9; border-radius:19px;
+  padding:20px; text-align:left; font-weight:400; overflow-wrap:anywhere
+}
+.popular button { display:flex; flex-direction:column; min-height:136px; position:relative }
+.popular b { padding-right:14px; font-size:17px }
+.popular button::after { content:'›'; position:absolute; top:14px; right:16px; color:#736a91; font-size:23px }
+.popular small { margin-top:auto; padding-top:18px }
+.popular button:hover,.leaders button:hover { border-color:#7951ee; background:#f3efff }
+.leaders button { display:grid; grid-template-columns:44px 2fr 1fr 1fr 1fr; gap:14px; align-items:center }
+.place { background:#eee9ff; color:#5324db; font-weight:bold; text-align:center; padding:8px; border-radius:50% }
+.leaders button:first-child .place { background:#ffe59c; color:#754700 }
+.openings { color:#5324db; text-align:right; font-weight:600 }
+@media(max-width:850px) {
+  .popular { grid-template-columns:repeat(2,minmax(0,1fr)); gap:9px }
+  .popular button { padding:14px }
+  .popular b { font-size:15px }
+  .leaders button { grid-template-columns:36px 1fr auto; padding:14px; gap:8px }
+  .leaders small { grid-column:2 }
+  .openings { font-size:14px }
+}
+@media(max-width:380px) { .popular { grid-template-columns:1fr } .popular button { min-height:100px } }

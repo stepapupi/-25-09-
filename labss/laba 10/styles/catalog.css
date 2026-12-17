@@ -1,0 +1,22 @@
+.catalogTitle { font-size:clamp(32px,4vw,46px) }
+.params {
+  display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:18px;
+  padding:clamp(16px,3vw,30px); background:#eae5ff; border-radius:24px;
+  align-items:end
+}
+.params label { font-weight:600; gap:7px }
+.params input,.params select { font-weight:400; border-color:transparent }
+.params input[type=search] { grid-column:1/-1; padding:16px; font-size:17px }
+.params label:has(select option[value=high]) { grid-column:span 2 }
+.params .intern { display:flex; align-items:center; align-self:center; cursor:pointer }
+.params .intern input { width:20px; height:20px; accent-color:#5324db }
+.params .clear { color:white; background:#5324db; grid-column-end:-1 }
+.params .clear:hover { background:#3814ae }
+@media(max-width:980px) {
+  .params { grid-template-columns:repeat(2,minmax(0,1fr)) }
+}
+@media(max-width:570px) {
+  .params { grid-template-columns:minmax(0,1fr); gap:12px }
+  .params label:has(select option[value=high]) { grid-column:auto }
+  .params input[type=search] { font-size:15px; padding:12px }
+}

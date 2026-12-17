@@ -1,0 +1,8 @@
+.identity,.photo { display:flex; align-items:center; gap:18px; flex-wrap:wrap }
+.identity { border-bottom:1px solid #e6e7ef; padding-bottom:22px }
+.identity div,.photo label { flex:1 1 200px; min-width:0 }
+.identity p { margin-bottom:0 }
+.avatar { width:104px; height:104px; border-radius:50%; display:grid; place-items:center; background:#efedff; color:#5020cd; font-size:40px; font-weight:bold }
+.chip { display:inline-block; max-width:100%; margin:8px 6px 0 0; padding:6px 12px; background:#efedff; border-radius:14px; color:#5020cd }
+
+.resume { background:linear-gradient(115deg,#f0ecff,white 65%) }

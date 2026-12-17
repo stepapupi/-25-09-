@@ -1,0 +1,7 @@
+.jobActions { display:flex; position:relative; gap:8px; margin-top:auto }
+.jobActions .respond { flex:1; padding-inline:8px; font-size:15px }
+.listing .jobActions .respond,.vacancy .jobActions .respond { margin:0 }
+.vacancy .jobActions { margin:10px 0 }
+.chatButton { display:flex; gap:6px; align-items:center; justify-content:center; border-radius:30px; padding:10px 14px }
+
+@media(max-width:390px) { .chatButton svg { display:none } }

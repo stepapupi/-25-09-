@@ -1,0 +1,35 @@
+.company b { display:grid; place-items:center; width:42px; height:42px; border-radius:50%; flex:none }
+
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr)); gap:18px }
+
+.company { font-weight:bold }
+
+.description { flex:1; margin-bottom:22px; font-size:15px }
+
+.listing { position:relative; transition:box-shadow .2s }
+.listing:hover,.listing:focus-within { box-shadow:0 6px 24px #31258620; border-color:#baaefa }
+.details { background:transparent; color:inherit; font:inherit; padding:0; text-align:left }
+.details::after { content:""; position:absolute; inset:0; border-radius:20px }
+.details:hover { color:#5324db; background:transparent }
+.respond { position:relative; width:100% }
+
+.description { display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; flex:0 1 auto; margin-bottom:0 }
+.listing .respond { margin-top:auto }
+.listing .description { padding:0; margin-bottom:20px }
+
+.listing h3 { font-size:23px; letter-spacing:-.035em }
+.listing strong { color:#5324db }
+.listing .respond:not(:disabled) { background:#5324db; color:white }
+.listing .respond:not(:disabled):hover { background:#3814ae }
+.listing .respond:not(:disabled)::after { content:" ↗"; margin-left:6px }
+.tags { display:flex; gap:6px; flex-wrap:wrap; margin:15px 0 }
+.tags span,.company .rating { padding:5px 10px; border-radius:8px; background:#f4f4f9; font-size:13px }
+.company .rating { background:#fff5da }
+
+.listing .respond.withdraw:not(:disabled) { background:#fff0f2; color:#aa2340 }
+.listing .respond.withdraw:not(:disabled):hover { background:#a92140; color:white }
+.listing .respond.withdraw::after { display:none }
+
+.employerName { min-width:0; flex:1 }
+.employerJobs { display:block; position:relative; z-index:1; padding:2px 0; background:transparent; color:#5324db; font-size:14px }
+.employerJobs:hover { background:transparent; color:#341185; text-decoration:underline }

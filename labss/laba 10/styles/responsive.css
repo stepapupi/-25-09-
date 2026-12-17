@@ -1,0 +1,32 @@
+@media(max-width:700px) {
+  nav { gap:4px; justify-content:center }
+  nav button { padding:9px; font-size:14px }
+  article { padding:18px }
+}
+
+@media(max-width:740px) {
+  .columns { grid-template-columns:minmax(0,1fr); gap:12px }
+  .identity button { width:100% }
+  dialog { padding:18px }
+}
+
+@media(max-width:970px) {
+  nav:has(button:nth-child(4)) { justify-content:center }
+  nav:has(button:nth-child(4)) .brand { margin:0 auto }
+  .filters button { font-size:13px; padding:8px 10px }
+}
+@media(max-width:740px) {
+  .hero { padding:20px }
+  .heroArrow { width:112px; right:10px; top:10px; transform:none }
+  .hero h1 { width:calc(100% - 96px); font-size:clamp(28px,6vw,36px); margin-bottom:22px; min-height:68px }
+  .filters,.search { width:100% }
+  .search { font-size:14px; padding:3px 10px; gap:6px }
+  .brand { width:100%; justify-content:center }
+  .brandLogo { width:106px; height:36px }
+}
+@media(max-width:390px) {
+  .hero { padding:15px }
+  .heroArrow { width:90px }
+  .hero h1 { width:calc(100% - 76px) }
+  .search input { font-size:13px }
+}

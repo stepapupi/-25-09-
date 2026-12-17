@@ -1,0 +1,65 @@
+.hero {
+  position:relative; overflow:hidden; background:#eae5ff;
+  padding:clamp(24px,4vw,54px); border-radius:30px;
+}
+.heroArrow { position:absolute; width:35%; right:1.95%; top:50%; transform:translateY(-50%); border-radius:20px }
+.heroArrow img { display:block; width:100%; transition:filter .2s }
+.heroArrow:hover img { filter:brightness(1.13) }
+.heroArrow:focus-visible { outline:3px solid #5324db; outline-offset:-4px }
+.hero h1 { font-size:clamp(32px,4.7vw,61px); font-weight:800; letter-spacing:-.055em }
+.hero em { color:#5324db }
+
+.search { width:60%; background:white; border-radius:16px; flex-wrap:nowrap; padding:4px 16px; color:#5324db; box-shadow:0 6px 20px #4422950c }
+.search svg { flex:none }
+.search input { padding:12px 0; border:0; color:#19162b; outline:none }
+.search:focus-within { box-shadow:0 0 0 2px #5324db }
+.filters { margin-top:16px; display:flex; flex-wrap:wrap; gap:7px; width:63% }
+.filters button { border-radius:24px; padding:9px 14px; background:#ffffffa8; font-size:14px; color:#322554 }
+.filters button:hover,.filters button[aria-pressed=true] { color:white; background:#251947 }
+
+@media(min-width:741px) {
+  .hero { overflow:visible }
+  .heroArrow { max-height:100% }
+  .heroArrow img { max-height:100%; object-fit:contain }
+  .hero ~ h2[aria-live] { min-height:46px; padding-right:min(49%,380px) }
+}
+.arrowHint {
+  position:absolute; right:0; top:calc(100% + 13px); z-index:1;
+  width:min(48%,370px); padding:10px 36px 10px 16px;
+  background:rgba(255,255,255,.28); color:#281457; border-radius:18px;
+  border:1px solid #784bef24;
+  -webkit-backdrop-filter:blur(12px); backdrop-filter:blur(12px);
+  font-size:clamp(14px,1.35vw,16px); font-weight:600; line-height:1.4;
+  box-shadow:0 4px 16px #4212b312;
+  pointer-events:none; transform-origin:75% 0;
+  animation:hintIn .45s cubic-bezier(.2,.8,.4,1.25), hintFloat 3s .45s ease-in-out infinite;
+}
+.hintPointer {
+  position:absolute; right:14%; bottom:100%; width:42%; height:auto;
+  color:#5824dc; filter:drop-shadow(0 0 1px white) drop-shadow(0 0 2px white);
+}
+@media(prefers-reduced-motion:no-preference) {
+  .hintPointer path:first-child {
+    stroke-dasharray:1; animation:drawPointer .85s .25s ease-in-out both;
+  }
+  .hintPointer path:last-child { animation:showTip .16s 1.05s both }
+}
+@keyframes drawPointer { from { stroke-dashoffset:1 } to { stroke-dashoffset:0 } }
+@keyframes showTip { from { opacity:0 } to { opacity:1 } }
+.arrowHint button {
+  pointer-events:auto; position:absolute; top:4px; right:4px;
+  padding:0; width:32px; height:32px; border-radius:50%;
+  font-size:21px; color:#5324db; background:transparent;
+}
+.arrowHint button:hover { background:#eee9ff }
+.arrowHint:focus-within { animation-play-state:paused }
+@keyframes hintIn {
+  from { opacity:0; transform:translateY(-8px) scale(.8) }
+  to { opacity:1; transform:none }
+}
+@keyframes hintFloat { 50% { transform:translateY(-5px) } }
+@media(max-width:740px) {
+  .arrowHint { position:relative; right:auto; top:auto; width:100%; margin:0 0 16px }
+  .hintPointer { right:0; width:72px }
+}
+@media(prefers-reduced-motion:reduce) { .arrowHint { animation:none } }

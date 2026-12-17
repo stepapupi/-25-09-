@@ -1,0 +1,21 @@
+dialog { width:min(430px,94%); padding:26px; border:none; border-radius:20px; color:inherit }
+dialog::backdrop { background:#15103788 }
+dialog h2 { margin:0 30px 20px 0 }
+.close { position:absolute; right:6px; top:4px; font-size:24px }
+form,label { display:grid; gap:14px }
+label { gap:4px; font-size:15px }
+form strong { color:#b12746 }
+
+dialog:has(.photo) { width:min(600px,94%) }
+form,label,.photo { min-width:0 }
+textarea { resize:vertical }
+
+summary { cursor:pointer; font-weight:bold; color:#5020cd }
+details label { margin-top:12px }
+
+dialog { border-top:5px solid #5324db }
+
+dialog .stay { background:#5324db; color:white }
+dialog .stay:hover { background:#3814ae }
+dialog .stay ~ .primary { background:#fff0f2; color:#aa2340 }
+dialog .stay ~ .primary:hover { background:#ce1734; color:white }
